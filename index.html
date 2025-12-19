@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CROCHETING LIFE</title>
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: #faf7f5;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #ffe9e3;
+            color: #333;
+        }
+
+        header h1 {
+            font-family: 'Indie Flower', cursive;
+            font-size: 3.2rem;
+            margin: 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 8px 0;
+            font-size: 1.2rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 10px;
+            background: #ffe9e3;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        .tagline {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            color: #555;
+            
+        }
+        input[type="button"] {
+            padding: 12px 24px;
+            background: #f7c7c7;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            transition: .2s;
+        }
+
+        input[type="button"]:hover {
+            background: #ffb4b4;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+            <img src="Untitled.jpg" alt="Crocheting Life Logo"
+                style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #f7c7c7;">
+            <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+
+            <h1>Crocheting life</h1>
+        </div>
+        <p>When life gets serious, we make it fun while crocheting.</p>
+    </header>
+
+    <div class="gallery">
+        <img src="https://pasticheak.in/cdn/shop/files/crochettulipstem_1500x.jpg?v=1711121863" alt="Crochet Flower">
+        <img src="https://i.pinimg.com/736x/2f/2c/19/2f2c19a7f556690cd91d2dd00c6e1e01.jpg" alt="Crochet Plushie">
+        <img src="https://i.pinimg.com/736x/45/20/3c/45203c153de447ff1f362bbd9348fed5.jpg" alt="Crochet Bag">
+    </div>
+
+    <div class="tagline">
+        Shop with us for exciting handmade products that fits in your aesthetic.
+    </div>
+
+    <div>
+        <input type="button" value="Buy Now">
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Crocheting Life. All rights reserved.</p>
+        <p>All rights reserved by Crocheting Life © 2025</p>
+
+    </footer>
+
+</body>
+
+</html>
